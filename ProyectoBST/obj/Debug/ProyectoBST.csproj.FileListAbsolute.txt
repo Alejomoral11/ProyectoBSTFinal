@@ -1,0 +1,7 @@
+C:\Users\Alejandro\source\repos\ProyectoBST\ProyectoBST\bin\Debug\ProyectoBST.exe.config
+C:\Users\Alejandro\source\repos\ProyectoBST\ProyectoBST\bin\Debug\ProyectoBST.exe
+C:\Users\Alejandro\source\repos\ProyectoBST\ProyectoBST\bin\Debug\ProyectoBST.pdb
+C:\Users\Alejandro\source\repos\ProyectoBST\ProyectoBST\obj\Debug\ProyectoBST.csproj.AssemblyReference.cache
+C:\Users\Alejandro\source\repos\ProyectoBST\ProyectoBST\obj\Debug\ProyectoBST.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro\source\repos\ProyectoBST\ProyectoBST\obj\Debug\ProyectoBST.exe
+C:\Users\Alejandro\source\repos\ProyectoBST\ProyectoBST\obj\Debug\ProyectoBST.pdb
